@@ -79,6 +79,10 @@ app.MapPost("/api/scorecards", async (ScoreRequest request, AppDbContext db, Gem
     {
         extraction = await extractor.ExtractAsync(commentary, ct);
     }
+    catch (NoInningsFoundException ex)
+    {
+        return Results.Json(new { errors = new { commentary = ex.Message } }, statusCode: StatusCodes.Status422UnprocessableEntity);
+    }
     catch (GeminiUnavailableException ex)
     {
         return Results.Json(new { errors = new { gemini = ex.Message } }, statusCode: StatusCodes.Status503ServiceUnavailable);

@@ -98,7 +98,7 @@ public sealed class GeminiExtractor(HttpClient http, IConfiguration config, ILog
         }
 
         if (parsed?.Innings is null || parsed.Innings.Count == 0)
-            throw new GeminiUnavailableException("Gemini found no innings in that commentary.");
+            throw new NoInningsFoundException("Gemini found no innings in that commentary.");
 
         return new ExtractionResult(parsed.Innings.Select(i => new InningsInput(
             string.IsNullOrWhiteSpace(i.Team) ? "Innings" : i.Team!.Trim(),
