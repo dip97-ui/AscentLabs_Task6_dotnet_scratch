@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gully Scorecard</title>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <div>
+      <h1>Gully Scorecard</h1>
+      <p class="tagline">Ball-by-ball commentary in, a checked scorecard out.</p>
+    </div>
+    <div class="status" id="status" aria-live="polite">Checking API…</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel">
+    <div class="panel-head">
+      <h2>Commentary</h2>
+      <div class="samples" id="samples"></div>
+    </div>
+    <label class="sr-only" for="commentary">Ball-by-ball commentary</label>
+    <textarea id="commentary" spellcheck="false" placeholder="Paste ball-by-ball commentary here, one ball per line.&#10;&#10;Gully Gang innings&#10;1.1 Pappu to Chotu, ek run.&#10;1.2 Pappu to Bunty, no run."></textarea>
+    <div class="row">
+      <button id="score" class="primary">Score it</button>
+      <button id="clear" class="ghost">Clear</button>
+      <span class="hint">Two wickets end an innings. Wides and no balls do not use a legal ball.</span>
+    </div>
+    <p class="error" id="error" role="alert" hidden></p>
+  </section>
+
+  <section id="result" class="result" hidden>
+    <div class="result-head">
+      <div>
+        <p class="eyebrow">Result</p>
+        <h2 id="result-line"></h2>
+      </div>
+      <p class="meta" id="result-meta"></p>
+    </div>
+
+    <div class="innings" id="innings"></div>
+
+    <section class="panel" id="warnings-panel" hidden>
+      <div class="panel-head"><h2>Warnings</h2><span class="count" id="warning-count"></span></div>
+      <p class="hint">These lines contradict the rules, so they are left out of the totals.</p>
+      <ul class="warnings" id="warnings"></ul>
+    </section>
+
+    <section class="panel" id="compare-panel" hidden>
+      <div class="panel-head"><h2>Expected vs AI</h2><span class="count" id="compare-name"></span></div>
+      <table class="table" id="compare"></table>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Ball by ball</h2></div>
+      <div id="balls"></div>
+    </section>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head"><h2>Match history</h2><button id="refresh" class="ghost small">Refresh</button></div>
+    <table class="table" id="history">
+      <thead><tr><th>When</th><th>Match</th><th>Score</th><th>Result</th><th>Warnings</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="hint" id="history-empty" hidden>No matches stored yet. Score one above.</p>
+  </section>
+</main>
+
+<footer class="wrap footer">
+  <p>ASP.NET Core API · Gemini extracts the deliveries, the scoring engine counts them · SQLite keeps the history.</p>
+</footer>
+
+<script src="/app.js"></script>
+</body>
+</html>
