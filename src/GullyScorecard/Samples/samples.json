@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Commentary 1",
+    "commentary": "Ravi XI won by 1 run.\n**Ravi XI innings**\n1.1 Imran to Sameer, no run, pushed to cover.\n1.2 Imran to Sameer, no run, defended back down the pitch.\n1.3 Imran to Sameer, SIX, pulled over square leg.\n1.4 Imran to Sameer, SIX, slog swept over midwicket.\n1.5 Imran to Sameer, OUT, caught at midwicket.\n1.6 Imran to Ravi, three runs, cut past point and the fielder chases it down.\n2.1 Zaid to Ravi, single, tucked off the pads to square leg.\n2.1w Zaid to Ravi, wide down the leg side, one extra, no run taken.\n2.2 Zaid to Anuj, dot ball, played straight to mid on.\n2.3 Zaid to Anuj, single, worked behind square on the leg side.\n2.3w Zaid to Anuj, wide down the leg side, one extra, no run taken.\n2.4 Zaid to Ravi, three runs, cut past point and the fielder chases it down.\n2.5 Zaid to Anuj, three runs, driven into the gap at long on.\n2.6 Zaid to Ravi, OUT, caught at cover.\n**Sameer XI innings**\n1.1 Ravi to Zaid, single, tucked off the pads to square leg.\n1.2 Ravi to Farhan, no run, defended back down the pitch.\n1.3 Ravi to Farhan, single, worked behind square on the leg side.\n1.4 Ravi to Zaid, FOUR, cut hard through point.\n1.5 Ravi to Zaid, OUT, caught at midwicket.\n1.6 Ravi to Karan, FOUR, driven past mid off.\n2.1 Imran to Farhan, no run, beaten outside off.\n2.2 Imran to Farhan, three runs, cut past point and the fielder chases it down.\n2.2w Imran to Farhan, wide down the leg side, one extra, no run taken.\n2.3 Imran to Karan, single, worked behind square on the leg side.\n2.4 Imran to Farhan, SIX, slog swept over midwicket.\n2.5 Imran to Farhan, three runs, driven into the gap at long on.\n2.6 Imran to Karan, OUT, run out, Karan short of the crease going for the second.",
+    "expectedSummary": "Ravi XI 25/2 (2.0) v Sameer XI 24/2 (2.0) - Ravi XI won by 1 run",
+    "expected": [
+      {
+        "team": "Ravi XI",
+        "score": "25/2",
+        "overs": "2.0",
+        "topScorer": "Sameer 12",
+        "bestBowler": "Zaid 1/10"
+      },
+      {
+        "team": "Sameer XI",
+        "score": "24/2",
+        "overs": "2.0",
+        "topScorer": "Farhan 13",
+        "bestBowler": "Ravi 1/10"
+      }
+    ]
+  },
+  {
+    "name": "Commentary 2",
+    "commentary": "Tigers won by 1 wicket.\n**Falcons innings**\n1.1 Nikhil to Arjun, single, tucked off the pads to square leg.\n1.2 Nikhil to Vivek, no run, defended back down the pitch.\n1.2w Nikhil to Vivek, wide down the leg side, one extra, no run taken.\n1.3 Nikhil to Vivek, FOUR, driven past mid off.\n1.4 Nikhil to Vivek, three runs, cut past point and the fielder chases it down.\n1.5 Nikhil to Arjun, OUT, caught at midwicket.\n1.6 Nikhil to Rohit, OUT, bowled, played all around a straight one.\n**Tigers innings**\n1.1 Arjun to Nikhil, no run, pushed to cover.\n1.2 Arjun to Nikhil, three runs, cut past point and the fielder chases it down.\n1.3 Arjun to Sahil, no run, beaten outside off.\n1.4 Arjun to Sahil, FOUR, cut hard through point.\n1.5 Arjun to Sahil, three runs, driven into the gap at long on.\n1.6 Arjun to Nikhil, OUT, bowled, played all around a straight one.",
+    "expectedSummary": "Falcons 9/2 (1.0) v Tigers 10/1 (1.0) - Tigers won by 1 wicket",
+    "expected": [
+      {
+        "team": "Falcons",
+        "score": "9/2",
+        "overs": "1.0",
+        "topScorer": "Vivek 7",
+        "bestBowler": "Nikhil 2/9"
+      },
+      {
+        "team": "Tigers",
+        "score": "10/1",
+        "overs": "1.0",
+        "topScorer": "Sahil 7",
+        "bestBowler": "Arjun 1/10"
+      }
+    ]
+  },
+  {
+    "name": "Commentary 3",
+    "commentary": "Blue Caps won by 1 run.\n**Blue Caps innings**\n1.1 Deep to Aman, no run, pushed to cover.\n1.2 Deep to Aman, two runs, flicked fine and back for the second.\n1.2w Deep to Aman, wide down the leg side, one extra, no run taken.\n1.3 Deep to Aman, three runs, driven into the gap at long on.\n1.4 Deep to Yash, two runs, driven to deep cover and they come back.\n1.4w Deep to Yash, wide down the leg side, one extra, no run taken.\n1.5 Deep to Yash, OUT, caught at midwicket.\n1.6 Deep to Naveen, OUT, bowled, played all around a straight one.\n**Red Caps innings**\n1.1 Aman to Deep, no run, pushed to cover.\n1.2 Aman to Deep, one run, pushed to mid off and a quick single taken.\n1.3 Aman to Suraj, no run, beaten outside off.\n1.4 Aman to Suraj, FOUR, cut hard through point.\n1.5 Aman to Suraj, three runs, driven into the gap at long on.\n1.6 Aman to Deep, OUT, bowled, played all around a straight one.",
+    "expectedSummary": "Blue Caps 9/2 (1.0) v Red Caps 8/1 (1.0) - Blue Caps won by 1 run",
+    "expected": [
+      {
+        "team": "Blue Caps",
+        "score": "9/2",
+        "overs": "1.0",
+        "topScorer": "Aman 5",
+        "bestBowler": "Deep 2/9"
+      },
+      {
+        "team": "Red Caps",
+        "score": "8/1",
+        "overs": "1.0",
+        "topScorer": "Suraj 7",
+        "bestBowler": "Aman 1/8"
+      }
+    ]
+  },
+  {
+    "name": "Commentary 4",
+    "commentary": "Valley Boys won by 1 wicket.\n**Hill Boys innings**\n1.1 Tenzin to Bilal, no run, pushed to cover.\n1.2 Tenzin to Bilal, three runs, cut past point and the fielder chases it down.\n1.2w Tenzin to Bilal, wide down the leg side, one extra, no run taken.\n1.3 Tenzin to Omkar, FOUR, driven past mid off.\n1.4 Tenzin to Omkar, one leg bye, off the pad, no run off the bat.\n1.5 Tenzin to Bilal, OUT, caught at midwicket.\n1.6 Tenzin to Rehan, OUT, bowled, played all around a straight one.\n**Valley Boys innings**\n1.1 Bilal to Jatin, single, tucked off the pads to square leg.\n1.2 Bilal to Tenzin, no run, defended back down the pitch.\n1.3 Bilal to Tenzin, no run, beaten outside off.\n1.4 Bilal to Tenzin, SIX, slog swept over midwicket.\n1.5 Bilal to Tenzin, three runs, driven into the gap at long on.\n1.6 Bilal to Jatin, OUT, run out, Jatin short of the crease going for the second.",
+    "expectedSummary": "Hill Boys 9/2 (1.0) v Valley Boys 10/1 (1.0) - Valley Boys won by 1 wicket",
+    "expected": [
+      {
+        "team": "Hill Boys",
+        "score": "9/2",
+        "overs": "1.0",
+        "topScorer": "Omkar 4",
+        "bestBowler": "Tenzin 2/8"
+      },
+      {
+        "team": "Valley Boys",
+        "score": "10/1",
+        "overs": "1.0",
+        "topScorer": "Tenzin 9",
+        "bestBowler": "Bilal 0/10"
+      }
+    ]
+  },
+  {
+    "name": "Commentary 5",
+    "commentary": "Gully Gang won by 8 runs.\n**Gully Gang innings**\n1.1 Pappu to Chotu, ek run, leg side pe khilaya, single le liya.\n1.2 Pappu to Bunty, no run, seedha mid on pe.\n1.2w Pappu to Bunty, wide leg side pe, ek extra, koi run nahi.\n1.3 Pappu to Bunty, teen run, long on ke gap mein, teen bhage.\n1.4 Pappu to Chotu, chauka, point ke through cut, boundary.\n1.4w Pappu to Chotu, wide bahar, ek extra, koi run nahi liya.\n1.5 Pappu to Chotu, OUT, clean bowled, andar aayi ball, Chotu beat ho gaya.\n1.6 Pappu to Golu, chhakka, seedha ground ke bahar, chhakka.\n**Street Kings innings**\n1.1 Chotu to Bunty, OUT, pehli ball pe hi bowled, Bunty kuch nahi kar paya.\n1.2 Chotu to Golu, ek run, third man ki taraf khilaya.\n1.3 Chotu to Pappu, no run, defend kiya.\n1.4 Chotu to Pappu, teen run, cover ke gap mein, teen bhage.\n1.5 Chotu to Golu, chauka, mid wicket ke through, boundary.\n1.6 Chotu to Golu, OUT, catch pakda cover pe, Golu wapas.",
+    "expectedSummary": "Gully Gang 16/1 (1.0) v Street Kings 8/2 (1.0) - Gully Gang won by 8 runs (deliberately messy Hinglish)",
+    "expected": [
+      {
+        "team": "Gully Gang",
+        "score": "16/1",
+        "overs": "1.0",
+        "topScorer": "Golu 6",
+        "bestBowler": "Pappu 1/16"
+      },
+      {
+        "team": "Street Kings",
+        "score": "8/2",
+        "overs": "1.0",
+        "topScorer": "Golu 5",
+        "bestBowler": "Chotu 2/8"
+      }
+    ]
+  }
+]
